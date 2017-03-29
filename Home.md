@@ -1,5 +1,5 @@
 欢迎来到Wilson2 wiki!
-![alt tag](https://github.com/mjrice/Wilson2/blob/master/doc/wilson-source-weblogo.png)
+![alt tag](https://github.com/mjrice/Wilson2/blob/master/doc/wilson-source-weblogo-swjtu.png)
 
 ## 1、材料耗材清单[点击进入](https://github.com/zhangberlin/Wilson2/wiki/1%E3%80%81%E5%87%86%E5%A4%87%E6%9D%90%E6%96%99)
 
