@@ -1,6 +1,6 @@
 Welcome to the Wilson2 wiki!
 
-# 1、准备的#材料
+# 1、准备材料
 
 # 2、打印零件
 
